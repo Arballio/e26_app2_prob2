@@ -1,0 +1,103 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Thu May 28 13:37:13 2026
+# Process ID: 22896
+# Current directory: C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent24984 C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.xpr
+# Log file: C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/vivado.log
+# Journal file: C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq\vivado.jou
+# Running On        :ArtCompuTop
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26200
+# Processor Detail  :AMD Ryzen AI 7 350 w/ Radeon 860M              
+# CPU Frequency     :1996 MHz
+# CPU Physical cores:8
+# CPU Logical cores :16
+# Host memory       :33598 MB
+# Swap memory       :13958 MB
+# Total Virtual     :47557 MB
+# Available Virtual :29157 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.xpr
+update_compile_order -fileset sources_1
+generate_target Simulation [get_files C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/bd/design_1/design_1.bd]
+export_ip_user_files -of_objects [get_files C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/bd/design_1/design_1.bd] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/bd/design_1/design_1.bd] -directory C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files -ipstatic_source_dir C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.cache/compile_simlib/modelsim} {questa=C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.cache/compile_simlib/questa} {riviera=C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.cache/compile_simlib/riviera} {activehdl=C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+launch_simulation
+source simul_module_sig_tb.tcl
+run all
+open_bd_design {C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/bd/design_1/design_1.bd}
+startgroup
+set_property CONFIG.CONST_VAL {0} [get_bd_cells M1_decodeur_i2s/xlconstant_0]
+endgroup
+close_sim
+save_bd_design
+generate_target Simulation [get_files C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/bd/design_1/design_1.bd]
+export_ip_user_files -of_objects [get_files C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/bd/design_1/design_1.bd] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/bd/design_1/design_1.bd] -directory C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files -ipstatic_source_dir C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.cache/compile_simlib/modelsim} {questa=C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.cache/compile_simlib/questa} {riviera=C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.cache/compile_simlib/riviera} {activehdl=C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+launch_simulation
+source simul_module_sig_tb.tcl
+run all
+open_bd_design {C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/bd/design_1/design_1.bd}
+import_files -norecurse {C:/Users/artbe/Documents/UNI/E26/e26_app2_prob/pb_logique_seq.srcs/sources_1/imports/new/M5_cpt.vhd C:/Users/artbe/Documents/UNI/E26/e26_app2_prob/pb_logique_seq.srcs/sources_1/imports/new/M5_MEF.vhd}
+update_compile_order -fileset sources_1
+close_sim
+launch_simulation
+source simul_module_sig_tb.tcl
+close_sim
+launch_simulation
+source simul_module_sig_tb.tcl
+run all
+close_sim
+launch_simulation
+set_property file_type {VHDL 2008} [get_files  C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sim_1/imports/new/simul_module_sig_tb.vhd]
+launch_simulation
+update_compile_order -fileset sources_1
+set_property file_type VHDL [get_files  C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sim_1/imports/new/simul_module_sig_tb.vhd]
+launch_simulation
+launch_simulation
+source simul_module_sig_tb.tcl
+run all
+close_sim
+launch_simulation
+source simul_module_sig_tb.tcl
+run all
+import_files -norecurse C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/calcul_param_01_J.vhd
+update_compile_order -fileset sources_1
+set_property is_enabled false [get_files  C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/calcul_param_1.vhd]
+update_compile_order -fileset sources_1
+close_sim
+launch_simulation
+source simul_module_sig_tb.tcl
+run all
+open_bd_design {C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/bd/design_1/design_1.bd}
+close_sim
+launch_simulation
+source simul_module_sig_tb.tcl
+run all
+close_sim
+launch_simulation
+source simul_module_sig_tb.tcl
+run all
+close_sim
+launch_simulation
+source simul_module_sig_tb.tcl
+run all
+close_sim
+launch_simulation
+source simul_module_sig_tb.tcl
+run all
+close_sim
+launch_simulation
+source simul_module_sig_tb.tcl
+run all
+update_module_reference design_1_calcul_param_1_0_0
+launch_runs synth_1 -jobs 16
+close_sim
+launch_simulation
+source simul_module_sig_tb.tcl
+run all
