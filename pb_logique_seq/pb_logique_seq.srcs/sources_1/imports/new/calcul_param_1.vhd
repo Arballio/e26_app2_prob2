@@ -33,7 +33,7 @@ use UNISIM.vcomponents.all;
 ----------------------------------------------------------------------------------
 -- 
 ----------------------------------------------------------------------------------
-entity calcul_param_1 is
+entity calcul_param_1a is
     Port (
     i_bclk    : in   std_logic; -- bit clock (I2S)
     i_reset   : in   std_logic;
@@ -41,11 +41,11 @@ entity calcul_param_1 is
     i_ech     : in   std_logic_vector (23 downto 0); -- echantillon en entr�e
     o_param   : out  std_logic_vector (7 downto 0)   -- param�tre calcul�
     );
-end calcul_param_1;
+end calcul_param_1a;
 
 ----------------------------------------------------------------------------------
 
-architecture Behavioral of calcul_param_1 is
+architecture Behavioral of calcul_param_1a is
 
 ---------------------------------------------------------------------------------
 -- Signaux

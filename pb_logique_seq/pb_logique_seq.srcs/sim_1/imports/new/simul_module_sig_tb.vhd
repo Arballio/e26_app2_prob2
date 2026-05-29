@@ -37,7 +37,8 @@ file rightInputFile : text;
 --Chemin depuis le fichier de simulation les fichiers se trouvent � la racine du projet
 --constant leftInputFileName : string := "../../../../leftInput.txt";
 constant leftInputFileName : string := "../../../../SignalHexa_1000Hz.txt"; 
-constant rightInputFileName : string := "../../../../rightInput.txt";
+constant rightInputFileName : string := "../../../../SignalHexa_1000Hz.txt";
+--constant rightInputFileName : string := "../../../../rightInput.txt";
 
 shared variable fstatusLeft : file_open_status := NAME_ERROR;
 shared variable fstatusRight : file_open_status := NAME_ERROR;
@@ -290,7 +291,17 @@ end process;
         
         s_btn <= "0000";
         s_sw <= "0001";
-        wait for 200 us;
+        wait for  5 ms;
+        
+        s_reset <= '1';
+        s_btn <= "1000";
+        wait for 2 us;
+        s_reset <= '0';
+        wait for 2 us;
+        
+        s_btn <= "0000";
+        s_sw <= "0001";
+        wait for  5 ms;
           
         std.env.stop;       
         --WAIT; -- will wait forever

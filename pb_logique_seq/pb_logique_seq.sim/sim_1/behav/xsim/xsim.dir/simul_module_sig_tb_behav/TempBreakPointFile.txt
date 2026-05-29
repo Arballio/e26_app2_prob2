@@ -1,1 +1,2 @@
 Breakpoint File Version 1.0
+101,true,"C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/pb_logique_seq/calcul_param_01_J.vhd"

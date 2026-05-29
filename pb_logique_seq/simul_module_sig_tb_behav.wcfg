@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="simul_module_sig_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="simul_module_sig_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000000 ms"></ZoomStartTime>
+      <ZoomEndTime time="13.015497455 ms"></ZoomEndTime>
+      <Cursor1Time time="10.008000000 ms"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="186"></NameColumnWidth>
+      <ValueColumnWidth column_width="79"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="13" />
+   <wvobject fp_name="/simul_module_sig_tb/d_val_ech_L" type="array">
+      <obj_property name="ElementShortName">d_val_ech_L[23:0]</obj_property>
+      <obj_property name="ObjectShortName">d_val_ech_L[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/simul_module_sig_tb/d_val_ech_R" type="array">
+      <obj_property name="ElementShortName">d_val_ech_R[23:0]</obj_property>
+      <obj_property name="ObjectShortName">d_val_ech_R[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/simul_module_sig_tb/d_val_ech_R_u" type="array">
+      <obj_property name="ElementShortName">d_val_ech_R_u[23:0]</obj_property>
+      <obj_property name="ObjectShortName">d_val_ech_R_u[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/simul_module_sig_tb/d_val_ech_L_u" type="array">
+      <obj_property name="ElementShortName">d_val_ech_L_u[23:0]</obj_property>
+      <obj_property name="ObjectShortName">d_val_ech_L_u[23:0]</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">100</obj_property>
+   </wvobject>
+   <wvobject fp_name="/simul_module_sig_tb/d_ech_reg_left" type="array">
+      <obj_property name="ElementShortName">d_ech_reg_left[23:0]</obj_property>
+      <obj_property name="ObjectShortName">d_ech_reg_left[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/simul_module_sig_tb/d_ech_reg_right" type="array">
+      <obj_property name="ElementShortName">d_ech_reg_right[23:0]</obj_property>
+      <obj_property name="ObjectShortName">d_ech_reg_right[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/simul_module_sig_tb/s_reset" type="logic">
+      <obj_property name="ElementShortName">s_reset</obj_property>
+      <obj_property name="ObjectShortName">s_reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/simul_module_sig_tb/s_btn" type="array">
+      <obj_property name="ElementShortName">s_btn[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s_btn[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/simul_module_sig_tb/s_sw" type="array">
+      <obj_property name="ElementShortName">s_sw[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s_sw[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/simul_module_sig_tb/d_param" type="array">
+      <obj_property name="ElementShortName">d_param[7:0]</obj_property>
+      <obj_property name="ObjectShortName">d_param[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/simul_module_sig_tb/d_led" type="array">
+      <obj_property name="ElementShortName">d_led[3:0]</obj_property>
+      <obj_property name="ObjectShortName">d_led[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/simul_module_sig_tb/leftInputFileName" type="array">
+      <obj_property name="ElementShortName">leftInputFileName[1:33]</obj_property>
+      <obj_property name="ObjectShortName">leftInputFileName[1:33]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/simul_module_sig_tb/rightInputFileName" type="array">
+      <obj_property name="ElementShortName">rightInputFileName[1:33]</obj_property>
+      <obj_property name="ObjectShortName">rightInputFileName[1:33]</obj_property>
+   </wvobject>
+</wave_config>

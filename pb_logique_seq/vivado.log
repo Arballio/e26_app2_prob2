@@ -3653,3 +3653,546 @@ WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-f
 WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
 WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
 ERROR: [Common 17-180] Spawn failed: No error
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+ERROR: [Common 17-180] Spawn failed: No error
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+ERROR: [Common 17-180] Spawn failed: No error
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'simul_module_sig_tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-13660] Precompiled IP simulation library mode is enabled (default). The design IP libraries will be referenced from the compiled library path. Please note that if the precompiled version of the library is not found from the path or the IP is in locked state, then the library source files for these IPs will be compiled locally as part of the compile order.
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2024.1/tps/boost_1_72_0'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'C:/Xilinx/Vivado/2024.1/data/xsim/xsim.ini' copied to run dir:'C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'simul_module_sig_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.sim/sim_1/behav/xsim'
+"xvlog --relax -prj simul_module_sig_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_xlconstant_0_2/sim/design_1_xlconstant_0_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_xlconstant_0_2
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_xlconstant_0_3/sim/design_1_xlconstant_0_3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_xlconstant_0_3
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_util_vector_logic_0_0/sim/design_1_util_vector_logic_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_util_vector_logic_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_xlconcat_0_0/sim/design_1_xlconcat_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_xlconcat_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_xlconstant_0_1/sim/design_1_xlconstant_0_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_xlconstant_0_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_xlslice_0_0/sim/design_1_xlslice_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_xlslice_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_xlconstant_0_0/sim/design_1_xlconstant_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_xlconstant_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+"xvhdl --relax -prj simul_module_sig_tb_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/compteur_nbits.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'compteur_nbits'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/mef_decod_i2s_v1b.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'mef_decod_i2s_v1b'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/reg_24b.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'reg_24b'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/reg_dec_24b.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'reg_dec_24b'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/mef_cod_i2s_vsb.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'mef_cod_i2s_vsb'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/mux2.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'mux2'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/reg_dec_24b_fd.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'reg_dec_24b_fd'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/affhex_pmodssd_v3.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'affhexPmodSSD_v3'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/pb_logique_seq/calcul_param_01_J.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'calcul_param_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/calcul_param_2.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'calcul_param_2'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/calcul_param_3.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'calcul_param_3'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/mux4.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'mux4'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/sig_fct_3.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'sig_fct_3'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/sig_fct_sat_dure.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'sig_fct_sat_dure'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/conditionne_btn_v7.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'conditionne_btn_v7'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/strb_gen_v3.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'strb_gen'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/module_commande.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'module_commande'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_compteur_nbits_0_0/sim/design_1_compteur_nbits_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_compteur_nbits_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_mef_decod_i2s_v1b_0_0/sim/design_1_mef_decod_i2s_v1b_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_mef_decod_i2s_v1b_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_reg_24b_0_0/sim/design_1_reg_24b_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_reg_24b_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_reg_24b_0_1/sim/design_1_reg_24b_0_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_reg_24b_0_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_reg_dec_24b_0_0/sim/design_1_reg_dec_24b_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_reg_dec_24b_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_compteur_nbits_0_1/sim/design_1_compteur_nbits_0_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_compteur_nbits_0_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_mef_cod_i2s_vsb_0_0/sim/design_1_mef_cod_i2s_vsb_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_mef_cod_i2s_vsb_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_mux2_0_0/sim/design_1_mux2_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_mux2_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_reg_dec_24b_fd_0_0/sim/design_1_reg_dec_24b_fd_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_reg_dec_24b_fd_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_affhexPmodSSD_v3_0_0/sim/design_1_affhexPmodSSD_v3_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_affhexPmodSSD_v3_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_calcul_param_1_0_0/sim/design_1_calcul_param_1_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_calcul_param_1_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_calcul_param_2_0_0/sim/design_1_calcul_param_2_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_calcul_param_2_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_calcul_param_3_0_0/sim/design_1_calcul_param_3_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_calcul_param_3_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_mux4_0_0/sim/design_1_mux4_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_mux4_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_mux4_0_1/sim/design_1_mux4_0_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_mux4_0_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_sig_fct_3_0_0/sim/design_1_sig_fct_3_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_sig_fct_3_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_sig_fct_sat_dure_0_0/sim/design_1_sig_fct_sat_dure_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_sig_fct_sat_dure_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_sig_fct_sat_dure_0_1/sim/design_1_sig_fct_sat_dure_0_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_sig_fct_sat_dure_0_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_module_commande_0_0/sim/design_1_module_commande_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_module_commande_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/sim/design_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'M1_decodeur_i2s_imp_17RYJKZ'
+INFO: [VRFC 10-3107] analyzing entity 'M9_codeur_i2s_imp_1VJCTGL'
+INFO: [VRFC 10-3107] analyzing entity 'design_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sim_1/imports/new/simul_module_sig_tb.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'simul_module_sig_tb'
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:08 . Memory (MB): peak = 3077.094 ; gain = 0.000
+INFO: [USF-XSim-69] 'compile' step finished in '8' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.sim/sim_1/behav/xsim'
+"xelab --debug typical --relax --mt 2 -L xil_defaultlib -L xlconstant_v1_1_9 -L util_vector_logic_v2_0_4 -L xlconcat_v2_1_6 -L xlslice_v1_0_4 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot simul_module_sig_tb_behav xil_defaultlib.simul_module_sig_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.1/bin/unwrapped/win64.o/xelab.exe --debug typical --relax --mt 2 -L xil_defaultlib -L xlconstant_v1_1_9 -L util_vector_logic_v2_0_4 -L xlconcat_v2_1_6 -L xlslice_v1_0_4 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot simul_module_sig_tb_behav xil_defaultlib.simul_module_sig_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling package ieee.std_logic_textio
+Compiling package std.env
+Compiling package unisim.vcomponents
+Compiling package vl.vl_types
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.compteur_nbits [\compteur_nbits(nbits=7)\]
+Compiling architecture design_1_compteur_nbits_0_1_arch of entity xil_defaultlib.design_1_compteur_nbits_0_1 [design_1_compteur_nbits_0_1_defa...]
+Compiling architecture behavioral of entity xil_defaultlib.mef_cod_i2s_vsb [mef_cod_i2s_vsb_default]
+Compiling architecture design_1_mef_cod_i2s_vsb_0_0_arch of entity xil_defaultlib.design_1_mef_cod_i2s_vsb_0_0 [design_1_mef_cod_i2s_vsb_0_0_def...]
+Compiling architecture behavioral of entity xil_defaultlib.mux2 [mux2_default]
+Compiling architecture design_1_mux2_0_0_arch of entity xil_defaultlib.design_1_mux2_0_0 [design_1_mux2_0_0_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg_dec_24b_fd [reg_dec_24b_fd_default]
+Compiling architecture design_1_reg_dec_24b_fd_0_0_arch of entity xil_defaultlib.design_1_reg_dec_24b_fd_0_0 [design_1_reg_dec_24b_fd_0_0_defa...]
+Compiling module util_vector_logic_v2_0_4.util_vector_logic_v2_0_4_util_ve...
+Compiling module xil_defaultlib.design_1_util_vector_logic_0_0
+Compiling module xlconcat_v2_1_6.xlconcat_v2_1_6_xlconcat_default
+Compiling module xil_defaultlib.design_1_xlconcat_0_0
+Compiling module xlconstant_v1_1_9.xlconstant_v1_1_9_xlconstant(CON...
+Compiling module xil_defaultlib.design_1_xlconstant_0_1
+Compiling module xlslice_v1_0_4.xlslice_v1_0_4_xlslice(DIN_WIDTH...
+Compiling module xil_defaultlib.design_1_xlslice_0_0
+Compiling architecture structure of entity xil_defaultlib.M9_codeur_i2s_imp_1VJCTGL [m9_codeur_i2s_imp_1vjctgl_defaul...]
+Compiling architecture behavioral of entity xil_defaultlib.affhexPmodSSD_v3 [affhexpmodssd_v3_default]
+Compiling architecture design_1_affhexpmodssd_v3_0_0_arch of entity xil_defaultlib.design_1_affhexPmodSSD_v3_0_0 [design_1_affhexpmodssd_v3_0_0_de...]
+Compiling architecture behavioral of entity xil_defaultlib.mef_decod_i2s_v1b [mef_decod_i2s_v1b_default]
+Compiling architecture design_1_mef_decod_i2s_v1b_0_0_arch of entity xil_defaultlib.design_1_mef_decod_i2s_v1b_0_0 [design_1_mef_decod_i2s_v1b_0_0_d...]
+Compiling architecture design_1_compteur_nbits_0_0_arch of entity xil_defaultlib.design_1_compteur_nbits_0_0 [design_1_compteur_nbits_0_0_defa...]
+Compiling architecture behavioral of entity xil_defaultlib.reg_24b [reg_24b_default]
+Compiling architecture design_1_reg_24b_0_0_arch of entity xil_defaultlib.design_1_reg_24b_0_0 [design_1_reg_24b_0_0_default]
+Compiling architecture design_1_reg_24b_0_1_arch of entity xil_defaultlib.design_1_reg_24b_0_1 [design_1_reg_24b_0_1_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg_dec_24b [reg_dec_24b_default]
+Compiling architecture design_1_reg_dec_24b_0_0_arch of entity xil_defaultlib.design_1_reg_dec_24b_0_0 [design_1_reg_dec_24b_0_0_default]
+Compiling module xlconstant_v1_1_9.xlconstant_v1_1_9_xlconstant(CON...
+Compiling module xil_defaultlib.design_1_xlconstant_0_2
+Compiling module xlconstant_v1_1_9.xlconstant_v1_1_9_xlconstant(CON...
+Compiling module xil_defaultlib.design_1_xlconstant_0_3
+Compiling architecture structure of entity xil_defaultlib.M1_decodeur_i2s_imp_17RYJKZ [m1_decodeur_i2s_imp_17ryjkz_defa...]
+Compiling architecture behavioral of entity xil_defaultlib.sig_fct_sat_dure [\sig_fct_sat_dure(c_ech_u24_max=...]
+Compiling architecture design_1_sig_fct_sat_dure_0_0_arch of entity xil_defaultlib.design_1_sig_fct_sat_dure_0_0 [design_1_sig_fct_sat_dure_0_0_de...]
+Compiling architecture behavioral of entity xil_defaultlib.sig_fct_sat_dure [sig_fct_sat_dure_default]
+Compiling architecture design_1_sig_fct_sat_dure_0_1_arch of entity xil_defaultlib.design_1_sig_fct_sat_dure_0_1 [design_1_sig_fct_sat_dure_0_1_de...]
+Compiling architecture behavioral of entity xil_defaultlib.sig_fct_3 [sig_fct_3_default]
+Compiling architecture design_1_sig_fct_3_0_0_arch of entity xil_defaultlib.design_1_sig_fct_3_0_0 [design_1_sig_fct_3_0_0_default]
+Compiling architecture behavioral of entity xil_defaultlib.calcul_param_1 [calcul_param_1_default]
+Compiling architecture design_1_calcul_param_1_0_0_arch of entity xil_defaultlib.design_1_calcul_param_1_0_0 [design_1_calcul_param_1_0_0_defa...]
+Compiling architecture behavioral of entity xil_defaultlib.calcul_param_2 [calcul_param_2_default]
+Compiling architecture design_1_calcul_param_2_0_0_arch of entity xil_defaultlib.design_1_calcul_param_2_0_0 [design_1_calcul_param_2_0_0_defa...]
+Compiling architecture behavioral of entity xil_defaultlib.calcul_param_3 [calcul_param_3_default]
+Compiling architecture design_1_calcul_param_3_0_0_arch of entity xil_defaultlib.design_1_calcul_param_3_0_0 [design_1_calcul_param_3_0_0_defa...]
+Compiling architecture behavioral of entity xil_defaultlib.strb_gen [strb_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.conditionne_btn_v7 [conditionne_btn_v7_default]
+Compiling architecture behavior of entity xil_defaultlib.module_commande [module_commande_default]
+Compiling architecture design_1_module_commande_0_0_arch of entity xil_defaultlib.design_1_module_commande_0_0 [design_1_module_commande_0_0_def...]
+Compiling architecture behavioral of entity xil_defaultlib.mux4 [mux4_default]
+Compiling architecture design_1_mux4_0_0_arch of entity xil_defaultlib.design_1_mux4_0_0 [design_1_mux4_0_0_default]
+Compiling architecture behavioral of entity xil_defaultlib.mux4 [\mux4(input_length=8)\]
+Compiling architecture design_1_mux4_0_1_arch of entity xil_defaultlib.design_1_mux4_0_1 [design_1_mux4_0_1_default]
+Compiling module xlconstant_v1_1_9.xlconstant_v1_1_9_xlconstant(CON...
+Compiling module xil_defaultlib.design_1_xlconstant_0_0
+Compiling architecture structure of entity xil_defaultlib.design_1 [design_1_default]
+Compiling architecture behavioral of entity xil_defaultlib.simul_module_sig_tb
+Built simulation snapshot simul_module_sig_tb_behav
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:08 . Memory (MB): peak = 3077.094 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '8' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "simul_module_sig_tb_behav -key {Behavioral:sim_1:Functional:simul_module_sig_tb} -tclbatch {simul_module_sig_tb.tcl} -protoinst "protoinst_files/design_1.protoinst" -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/design_1.protoinst
+Time resolution is 1 ps
+source simul_module_sig_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+WARNING: Simulation object /simul_module_sig_tb/leftInputFile was not traceable in the design for the following reason:
+Vivado Simulator does not yet support tracing of VHDL variables.
+WARNING: Simulation object /simul_module_sig_tb/rightInputFile was not traceable in the design for the following reason:
+Vivado Simulator does not yet support tracing of VHDL variables.
+WARNING: Simulation object /simul_module_sig_tb/fstatusLeft was not traceable in the design for the following reason:
+Vivado Simulator does not yet support tracing of VHDL variables.
+WARNING: Simulation object /simul_module_sig_tb/fstatusRight was not traceable in the design for the following reason:
+Vivado Simulator does not yet support tracing of VHDL variables.
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'simul_module_sig_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:17 ; elapsed = 00:00:22 . Memory (MB): peak = 3077.094 ; gain = 0.000
+run all
+$stop called at time : 204 us : File "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sim_1/imports/new/simul_module_sig_tb.vhd" Line 295
+open_bd_design {C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/bd/design_1/design_1.bd}
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+ERROR: [Common 17-180] Spawn failed: No error
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'simul_module_sig_tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-13660] Precompiled IP simulation library mode is enabled (default). The design IP libraries will be referenced from the compiled library path. Please note that if the precompiled version of the library is not found from the path or the IP is in locked state, then the library source files for these IPs will be compiled locally as part of the compile order.
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2024.1/tps/boost_1_72_0'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'C:/Xilinx/Vivado/2024.1/data/xsim/xsim.ini' copied to run dir:'C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'simul_module_sig_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.sim/sim_1/behav/xsim'
+"xvlog --relax -prj simul_module_sig_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_xlconstant_0_2/sim/design_1_xlconstant_0_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_xlconstant_0_2
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_xlconstant_0_3/sim/design_1_xlconstant_0_3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_xlconstant_0_3
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_util_vector_logic_0_0/sim/design_1_util_vector_logic_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_util_vector_logic_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_xlconcat_0_0/sim/design_1_xlconcat_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_xlconcat_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_xlconstant_0_1/sim/design_1_xlconstant_0_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_xlconstant_0_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_xlslice_0_0/sim/design_1_xlslice_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_xlslice_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_xlconstant_0_0/sim/design_1_xlconstant_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_xlconstant_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+"xvhdl --relax -prj simul_module_sig_tb_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/compteur_nbits.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'compteur_nbits'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/mef_decod_i2s_v1b.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'mef_decod_i2s_v1b'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/reg_24b.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'reg_24b'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/reg_dec_24b.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'reg_dec_24b'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/mef_cod_i2s_vsb.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'mef_cod_i2s_vsb'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/mux2.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'mux2'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/reg_dec_24b_fd.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'reg_dec_24b_fd'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/affhex_pmodssd_v3.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'affhexPmodSSD_v3'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/pb_logique_seq/calcul_param_01_J.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'calcul_param_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/calcul_param_2.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'calcul_param_2'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/calcul_param_3.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'calcul_param_3'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/mux4.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'mux4'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/sig_fct_3.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'sig_fct_3'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/sig_fct_sat_dure.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'sig_fct_sat_dure'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/conditionne_btn_v7.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'conditionne_btn_v7'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/strb_gen_v3.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'strb_gen'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/module_commande.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'module_commande'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_compteur_nbits_0_0/sim/design_1_compteur_nbits_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_compteur_nbits_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_mef_decod_i2s_v1b_0_0/sim/design_1_mef_decod_i2s_v1b_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_mef_decod_i2s_v1b_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_reg_24b_0_0/sim/design_1_reg_24b_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_reg_24b_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_reg_24b_0_1/sim/design_1_reg_24b_0_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_reg_24b_0_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_reg_dec_24b_0_0/sim/design_1_reg_dec_24b_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_reg_dec_24b_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_compteur_nbits_0_1/sim/design_1_compteur_nbits_0_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_compteur_nbits_0_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_mef_cod_i2s_vsb_0_0/sim/design_1_mef_cod_i2s_vsb_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_mef_cod_i2s_vsb_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_mux2_0_0/sim/design_1_mux2_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_mux2_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_reg_dec_24b_fd_0_0/sim/design_1_reg_dec_24b_fd_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_reg_dec_24b_fd_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_affhexPmodSSD_v3_0_0/sim/design_1_affhexPmodSSD_v3_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_affhexPmodSSD_v3_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_calcul_param_1_0_0/sim/design_1_calcul_param_1_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_calcul_param_1_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_calcul_param_2_0_0/sim/design_1_calcul_param_2_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_calcul_param_2_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_calcul_param_3_0_0/sim/design_1_calcul_param_3_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_calcul_param_3_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_mux4_0_0/sim/design_1_mux4_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_mux4_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_mux4_0_1/sim/design_1_mux4_0_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_mux4_0_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_sig_fct_3_0_0/sim/design_1_sig_fct_3_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_sig_fct_3_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_sig_fct_sat_dure_0_0/sim/design_1_sig_fct_sat_dure_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_sig_fct_sat_dure_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_sig_fct_sat_dure_0_1/sim/design_1_sig_fct_sat_dure_0_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_sig_fct_sat_dure_0_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/ip/design_1_module_commande_0_0/sim/design_1_module_commande_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'design_1_module_commande_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.ip_user_files/bd/design_1/sim/design_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'M1_decodeur_i2s_imp_17RYJKZ'
+INFO: [VRFC 10-3107] analyzing entity 'M9_codeur_i2s_imp_1VJCTGL'
+INFO: [VRFC 10-3107] analyzing entity 'design_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sim_1/imports/new/simul_module_sig_tb.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'simul_module_sig_tb'
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:08 . Memory (MB): peak = 3077.094 ; gain = 0.000
+INFO: [USF-XSim-69] 'compile' step finished in '8' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.sim/sim_1/behav/xsim'
+"xelab --debug typical --relax --mt 2 -L xil_defaultlib -L xlconstant_v1_1_9 -L util_vector_logic_v2_0_4 -L xlconcat_v2_1_6 -L xlslice_v1_0_4 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot simul_module_sig_tb_behav xil_defaultlib.simul_module_sig_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.1/bin/unwrapped/win64.o/xelab.exe --debug typical --relax --mt 2 -L xil_defaultlib -L xlconstant_v1_1_9 -L util_vector_logic_v2_0_4 -L xlconcat_v2_1_6 -L xlslice_v1_0_4 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot simul_module_sig_tb_behav xil_defaultlib.simul_module_sig_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling package ieee.std_logic_textio
+Compiling package std.env
+Compiling package unisim.vcomponents
+Compiling package vl.vl_types
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.compteur_nbits [\compteur_nbits(nbits=7)\]
+Compiling architecture design_1_compteur_nbits_0_1_arch of entity xil_defaultlib.design_1_compteur_nbits_0_1 [design_1_compteur_nbits_0_1_defa...]
+Compiling architecture behavioral of entity xil_defaultlib.mef_cod_i2s_vsb [mef_cod_i2s_vsb_default]
+Compiling architecture design_1_mef_cod_i2s_vsb_0_0_arch of entity xil_defaultlib.design_1_mef_cod_i2s_vsb_0_0 [design_1_mef_cod_i2s_vsb_0_0_def...]
+Compiling architecture behavioral of entity xil_defaultlib.mux2 [mux2_default]
+Compiling architecture design_1_mux2_0_0_arch of entity xil_defaultlib.design_1_mux2_0_0 [design_1_mux2_0_0_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg_dec_24b_fd [reg_dec_24b_fd_default]
+Compiling architecture design_1_reg_dec_24b_fd_0_0_arch of entity xil_defaultlib.design_1_reg_dec_24b_fd_0_0 [design_1_reg_dec_24b_fd_0_0_defa...]
+Compiling module util_vector_logic_v2_0_4.util_vector_logic_v2_0_4_util_ve...
+Compiling module xil_defaultlib.design_1_util_vector_logic_0_0
+Compiling module xlconcat_v2_1_6.xlconcat_v2_1_6_xlconcat_default
+Compiling module xil_defaultlib.design_1_xlconcat_0_0
+Compiling module xlconstant_v1_1_9.xlconstant_v1_1_9_xlconstant(CON...
+Compiling module xil_defaultlib.design_1_xlconstant_0_1
+Compiling module xlslice_v1_0_4.xlslice_v1_0_4_xlslice(DIN_WIDTH...
+Compiling module xil_defaultlib.design_1_xlslice_0_0
+Compiling architecture structure of entity xil_defaultlib.M9_codeur_i2s_imp_1VJCTGL [m9_codeur_i2s_imp_1vjctgl_defaul...]
+Compiling architecture behavioral of entity xil_defaultlib.affhexPmodSSD_v3 [affhexpmodssd_v3_default]
+Compiling architecture design_1_affhexpmodssd_v3_0_0_arch of entity xil_defaultlib.design_1_affhexPmodSSD_v3_0_0 [design_1_affhexpmodssd_v3_0_0_de...]
+Compiling architecture behavioral of entity xil_defaultlib.mef_decod_i2s_v1b [mef_decod_i2s_v1b_default]
+Compiling architecture design_1_mef_decod_i2s_v1b_0_0_arch of entity xil_defaultlib.design_1_mef_decod_i2s_v1b_0_0 [design_1_mef_decod_i2s_v1b_0_0_d...]
+Compiling architecture design_1_compteur_nbits_0_0_arch of entity xil_defaultlib.design_1_compteur_nbits_0_0 [design_1_compteur_nbits_0_0_defa...]
+Compiling architecture behavioral of entity xil_defaultlib.reg_24b [reg_24b_default]
+Compiling architecture design_1_reg_24b_0_0_arch of entity xil_defaultlib.design_1_reg_24b_0_0 [design_1_reg_24b_0_0_default]
+Compiling architecture design_1_reg_24b_0_1_arch of entity xil_defaultlib.design_1_reg_24b_0_1 [design_1_reg_24b_0_1_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg_dec_24b [reg_dec_24b_default]
+Compiling architecture design_1_reg_dec_24b_0_0_arch of entity xil_defaultlib.design_1_reg_dec_24b_0_0 [design_1_reg_dec_24b_0_0_default]
+Compiling module xlconstant_v1_1_9.xlconstant_v1_1_9_xlconstant(CON...
+Compiling module xil_defaultlib.design_1_xlconstant_0_2
+Compiling module xlconstant_v1_1_9.xlconstant_v1_1_9_xlconstant(CON...
+Compiling module xil_defaultlib.design_1_xlconstant_0_3
+Compiling architecture structure of entity xil_defaultlib.M1_decodeur_i2s_imp_17RYJKZ [m1_decodeur_i2s_imp_17ryjkz_defa...]
+Compiling architecture behavioral of entity xil_defaultlib.sig_fct_sat_dure [\sig_fct_sat_dure(c_ech_u24_max=...]
+Compiling architecture design_1_sig_fct_sat_dure_0_0_arch of entity xil_defaultlib.design_1_sig_fct_sat_dure_0_0 [design_1_sig_fct_sat_dure_0_0_de...]
+Compiling architecture behavioral of entity xil_defaultlib.sig_fct_sat_dure [sig_fct_sat_dure_default]
+Compiling architecture design_1_sig_fct_sat_dure_0_1_arch of entity xil_defaultlib.design_1_sig_fct_sat_dure_0_1 [design_1_sig_fct_sat_dure_0_1_de...]
+Compiling architecture behavioral of entity xil_defaultlib.sig_fct_3 [sig_fct_3_default]
+Compiling architecture design_1_sig_fct_3_0_0_arch of entity xil_defaultlib.design_1_sig_fct_3_0_0 [design_1_sig_fct_3_0_0_default]
+Compiling architecture behavioral of entity xil_defaultlib.calcul_param_1 [calcul_param_1_default]
+Compiling architecture design_1_calcul_param_1_0_0_arch of entity xil_defaultlib.design_1_calcul_param_1_0_0 [design_1_calcul_param_1_0_0_defa...]
+Compiling architecture behavioral of entity xil_defaultlib.calcul_param_2 [calcul_param_2_default]
+Compiling architecture design_1_calcul_param_2_0_0_arch of entity xil_defaultlib.design_1_calcul_param_2_0_0 [design_1_calcul_param_2_0_0_defa...]
+Compiling architecture behavioral of entity xil_defaultlib.calcul_param_3 [calcul_param_3_default]
+Compiling architecture design_1_calcul_param_3_0_0_arch of entity xil_defaultlib.design_1_calcul_param_3_0_0 [design_1_calcul_param_3_0_0_defa...]
+Compiling architecture behavioral of entity xil_defaultlib.strb_gen [strb_gen_default]
+Compiling architecture behavioral of entity xil_defaultlib.conditionne_btn_v7 [conditionne_btn_v7_default]
+Compiling architecture behavior of entity xil_defaultlib.module_commande [module_commande_default]
+Compiling architecture design_1_module_commande_0_0_arch of entity xil_defaultlib.design_1_module_commande_0_0 [design_1_module_commande_0_0_def...]
+Compiling architecture behavioral of entity xil_defaultlib.mux4 [mux4_default]
+Compiling architecture design_1_mux4_0_0_arch of entity xil_defaultlib.design_1_mux4_0_0 [design_1_mux4_0_0_default]
+Compiling architecture behavioral of entity xil_defaultlib.mux4 [\mux4(input_length=8)\]
+Compiling architecture design_1_mux4_0_1_arch of entity xil_defaultlib.design_1_mux4_0_1 [design_1_mux4_0_1_default]
+Compiling module xlconstant_v1_1_9.xlconstant_v1_1_9_xlconstant(CON...
+Compiling module xil_defaultlib.design_1_xlconstant_0_0
+Compiling architecture structure of entity xil_defaultlib.design_1 [design_1_default]
+Compiling architecture behavioral of entity xil_defaultlib.simul_module_sig_tb
+Built simulation snapshot simul_module_sig_tb_behav
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:07 . Memory (MB): peak = 3077.094 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '7' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "simul_module_sig_tb_behav -key {Behavioral:sim_1:Functional:simul_module_sig_tb} -tclbatch {simul_module_sig_tb.tcl} -protoinst "protoinst_files/design_1.protoinst" -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/design_1.protoinst
+Time resolution is 1 ps
+source simul_module_sig_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+WARNING: Simulation object /simul_module_sig_tb/leftInputFile was not traceable in the design for the following reason:
+Vivado Simulator does not yet support tracing of VHDL variables.
+WARNING: Simulation object /simul_module_sig_tb/rightInputFile was not traceable in the design for the following reason:
+Vivado Simulator does not yet support tracing of VHDL variables.
+WARNING: Simulation object /simul_module_sig_tb/fstatusLeft was not traceable in the design for the following reason:
+Vivado Simulator does not yet support tracing of VHDL variables.
+WARNING: Simulation object /simul_module_sig_tb/fstatusRight was not traceable in the design for the following reason:
+Vivado Simulator does not yet support tracing of VHDL variables.
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'simul_module_sig_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:16 ; elapsed = 00:00:21 . Memory (MB): peak = 3077.094 ; gain = 0.000
+run all
+$stop called at time : 204 us : File "C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sim_1/imports/new/simul_module_sig_tb.vhd" Line 295
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+ERROR: [Common 17-180] Spawn failed: No error
+set_property is_enabled true [get_files  C:/Users/artbe/Documents/UNI/E26/app2/pb_logique_seq/pb_logique_seq.srcs/sources_1/imports/new/calcul_param_1.vhd]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+update_compile_order -fileset sources_1
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\new\calcul_param_1.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sources_1\imports\pb_logique_seq\calcul_param_01_J.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\artbe\Documents\UNI\E26\app2\pb_logique_seq\pb_logique_seq.srcs\sim_1\imports\new\simul_module_sig_tb.vhd:]
+ERROR: [Common 17-180] Spawn failed: No error

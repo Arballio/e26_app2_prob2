@@ -34,7 +34,7 @@ use UNISIM.vcomponents.all;
 ----------------------------------------------------------------------------------
 -- 
 ----------------------------------------------------------------------------------
-entity calcul_param_1 is
+entity calcul_param_1a is
     Port (
     i_bclk    : in   std_logic; -- bit clock (I2S)
     i_reset   : in   std_logic;
@@ -42,11 +42,11 @@ entity calcul_param_1 is
     i_ech     : in   std_logic_vector (23 downto 0); -- echantillon en entr�e
     o_param   : out  std_logic_vector (7 downto 0)   -- param�tre calcul�
     );
-end calcul_param_1;
+end calcul_param_1a;
 
 ----------------------------------------------------------------------------------
 
-architecture Behavioral of calcul_param_1 is
+architecture Behavioral of calcul_param_1a is
 
 ---------------------------------------------------------------------------------
 -- Signaux
@@ -96,22 +96,24 @@ signal s_current, s_next : state;
 ---------------------------------------------------------------------------------------------
 begin 
 -- Changement d'etats
-   -- process(i_bclk)
-   -- begin
-   --     if rising_edge(i_bclk) then
-   --         s_current <= s_next;
-   --     end if;
-   -- end process;
+    process(i_bclk,s_next,s_current)
+    begin
+        if rising_edge(i_bclk) then
+            s_current <= s_next;
+        end if;
+    end process;
     
     
    --Condition de transition 
-    process ( s_current)
+    process ( s_current,i_ech,i_reset,s_next)
         begin
             case s_current is
             when S0 =>
                 if ((i_ech(23) = '0') and(i_en = '1')) then
-                    s_next <= S1;
-                 end if;
+                    s_next <= S1;              
+                else
+                    s_next <= s0;
+                end if;
      --           if (i_ech = "00000000000000000000000" AND zero = '0') then
     --            s_next <= S1;
     --            zero <= '1';
